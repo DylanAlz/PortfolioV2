@@ -1,0 +1,55 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.hero-section Dither {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-section h1 {
+  position: absolute;
+  top: 40%;
+  left: 5%;
+  font-size: 4rem;
+  text-align: center;
+}
+
+.hero-section p {
+  position: absolute;
+  top: 47%;
+  left: 5%;
+  font-size: 4rem;
+  text-align: center;
+}
+
+.typing-effect h1 {
+  overflow: hidden;
+  border-right: 0.15em solid white;
+  white-space: nowrap;
+  animation: typing 2.0s steps(35), blink-caret 0.75s step-end infinite;
+}
+
+/* animations */
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 17ch;
+  }
+}
+
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: white;
+  }
+}

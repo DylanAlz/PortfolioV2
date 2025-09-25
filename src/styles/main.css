@@ -1,0 +1,10 @@
+:root, body, html {
+  margin: 0;
+  font-family: "Quicksand", system-ui;
+  background-color: #26272c;
+  color: ghostwhite;
+}
+
+::selection {
+  background-color: #121928;
+}
